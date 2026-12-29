@@ -48,7 +48,7 @@ int main(int argc, char **argv)
 	cmph_io_adapter_t *source;
 	while (1)
 	{
-		char ch = (char)getopt(argc, argv, "hVvk:m:");
+		int ch = getopt(argc, argv, "hVvk:m:");
 		if (ch == -1) break;
 		switch (ch)
 		{

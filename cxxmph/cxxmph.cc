@@ -35,7 +35,7 @@ int main(int argc, char** argv) {
 
   int verbosity = 0;
   while (1) {
-    char ch = (char)getopt(argc, argv, "hvV");
+    int ch = getopt(argc, argv, "hvV");
     if (ch == -1) break;
     switch (ch) {
       case 'h':
