@@ -53,7 +53,7 @@ int main(int argc, char **argv)
 
 	while (1)
 	{
-		char ch = (char)getopt(argc, argv, "hVvt:k:m:");
+		int ch = getopt(argc, argv, "hVvt:k:m:");
 		if (ch == -1) break;
 		switch (ch)
 		{

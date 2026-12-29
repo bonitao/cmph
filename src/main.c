@@ -88,7 +88,7 @@ int main(int argc, char **argv)
 	cmph_uint32 keys_per_bin = 1;
 	while (1)
 	{
-		char ch = (char)getopt(argc, argv, "hVvgc:k:a:M:b:t:f:m:d:s:");
+		int ch = getopt(argc, argv, "hVvgc:k:a:M:b:t:f:m:d:s:");
 		if (ch == -1) break;
 		switch (ch)
 		{
